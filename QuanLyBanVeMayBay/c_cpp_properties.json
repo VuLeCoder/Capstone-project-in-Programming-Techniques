@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "D:/CODE/mingw64/mingw64/include/gtk-3.0",
+                "D:/CODE/mingw64/mingw64/include/glib-2.0",
+                "D:/CODE/mingw64/mingw64/include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "cStandard": "c11",
+            "compilerPath": "D:/CODE/mingw64/mingw64/bin/gcc.exe",
+            "intelliSenseMode": "windows-gcc-x86"
+        }
+    ],
+    "version": 4
+}
